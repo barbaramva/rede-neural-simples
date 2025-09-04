@@ -24,15 +24,48 @@ A ideia era explorar cada cálculo de forma manual, para entender em profundidad
 
 ---
 
-## 📊 Trecho do código
+## 📊 Trecho do código: "Escrever o Algoritmo"
 ```
-# Exemplo de uso
-modelo = AlgoritmoNeuralNetworkDSA(taxa_aprendizado=0.01, num_iteracoes=1000)
-modelo.fit(X_treino, y_treino)
-previsoes = modelo.predict(X_teste)
-print(previsoes)
-```
+# Classe para definição do algoritmo, a 'caixa' onde guardaremos a rede neural
+class AlgoritmoNeuralNetworkDSA:
 
+    """
+    def __init__ > é o construtor → sempre que você cria um objeto da classe, esse método é executado automaticamente.
+    Ele recebe dois parâmetros principais:
+    *taxa_aprendizado → controla o tamanho dos passos na atualização dos pesos (quanto maior, mais rápido aprende, mas pode ficar instável).
+    *num_iteracoes → quantas vezes o algoritmo vai repetir o processo de aprendizado (treinamento).
+    """
+
+    # Método1:  construtor (inicializa atributos da classe quando um objeto for criado)
+    def __init__(self, taxa_aprendizado, num_iteracoes):
+        
+        # Inicializa os atributos da classe com os valores passados como argumento 
+        self.taxa_aprendizado = taxa_aprendizado
+        self.num_iteracoes = num_iteracoes
+        
+        # Inicializa os coeficientes com None (isso é o que o modelo irá aprender)
+        self.pesos = None
+        self.bias = None
+
+        """
+        Isso significa: “ainda não temos valores, mas vamos aprender depois”.
+        Durante o treinamento, esses valores vão sendo ajustados até que a rede aprenda a resolver o problema.
+        """
+```
+---
+## 📊 Trecho do código: "Treinamento do Modelo"
+```
+# Define os hiperparâmetros (controlam o processo de treinamento)
+taxa_aprendizado = 0.01
+num_iteracoes = 1000
+
+# Cria o modelo a partir da classe (cria instância da classe, ou seja, um objeto)
+modelo_dsa = AlgoritmoNeuralNetworkDSA(taxa_aprendizado, num_iteracoes)
+
+# Treina o modelo
+modelo_dsa.fit(X_treino, y_treino)
+```
+---
 ## 📊 Exemplo de saída
 ```
 Treinamento do Modelo na Iteração 999
