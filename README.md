@@ -5,7 +5,7 @@ O objetivo principal foi **entender na prática como pesos, bias, forward pass e
 
 ---
 
-## 🎓 Contexto
+## Contexto
 Este projeto faz parte dos estudos da **Formação Cientista de Dados 4.0** da **DSA (Data Science Academy)**,  
 dentro do curso **"Matemática e Estatística Aplicada Para Data Science, Machine Learning e IA"**.  
 
@@ -18,13 +18,13 @@ A ideia era explorar cada cálculo de forma manual, para entender em profundidad
 
 ---
 
-## 🔧 Tecnologias
+## Tecnologias
 - Python 3.10+
 - NumPy (para manipulação de arrays e operações matriciais)
 
 ---
 
-## 📊 Trecho do código: "Escrever o Algoritmo"
+## Trecho do código: "Escrever o Algoritmo"
 ```
 # Classe para definição do algoritmo, a 'caixa' onde guardaremos a rede neural
 class AlgoritmoNeuralNetworkDSA:
@@ -53,7 +53,7 @@ class AlgoritmoNeuralNetworkDSA:
         """
 ```
 ---
-## 📊 Trecho do código: "Treinamento do Modelo"
+## Trecho do código: "Treinamento do Modelo"
 ```
 # Define os hiperparâmetros (controlam o processo de treinamento)
 taxa_aprendizado = 0.01
@@ -66,7 +66,7 @@ modelo_dsa = AlgoritmoNeuralNetworkDSA(taxa_aprendizado, num_iteracoes)
 modelo_dsa.fit(X_treino, y_treino)
 ```
 ---
-## 📊 Exemplo de saída
+## Exemplo de saída
 ```
 Treinamento do Modelo na Iteração 999
 Previsão antes da função de ativação: [-0.93972712  0.07985784  0.38995234 -1.64921759  2.42912227  3.21221041]
@@ -77,6 +77,6 @@ Valor de bias: -1.0140559767214115
 
 Treinamento Concluído!
 ```
-## 🎯 Conclusão 
+## Conclusão 
 Este projeto foi desenvolvido **com fins educacionais**.  
 O intuito não foi atingir alta performance ou acurácia, mas sim **construir entendimento sólido da base matemática que sustenta as redes neurais**.
